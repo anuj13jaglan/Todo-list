@@ -79,9 +79,6 @@ hideshow.addEventListener("click", () => {
     }
 });
 
-let currentTask = null;
-let currentDesc = null;
-
 let input = document.createElement("input");
 input.placeholder = "Enter task Name";
 input.className = "border border-black bg-purple-200 m-2 p-2";
@@ -291,24 +288,6 @@ for (let i = 0; i < tasks.length; i++) {
 
 // save button ka kaam
 savebtn.addEventListener("click", () => {
-
-    if (currentTask != null) {
-
-        currentTask.innerText = input.value;
-        currentDesc.innerText = desc.value;
-
-        currentTask = null;
-        currentDesc = null;
-
-        input.value = "";
-        desc.value = "";
-
-        frame1.style.display = "none";
-        frame2.style.display = "block";
-        hideshow.innerText = "Hide";
-
-        return;
-    }
 
     if (input.value == "" || desc.value == "") {
         alert("Enter details");
